@@ -1,19 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Digital Clock</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <div class="clock-container">
-        <h1>Digital Clock</h1>
+      <div class="clock-icon">◷</div>
+
+      <p class="greeting" id="greeting">GOOD EVENING</p>
+
+      <h1>Digital Clock</h1>
+      <div class="clock-box">
         <div id="clock">00:00:00</div>
-        <p id="date"></p>
+        <span id="period">AM</span>
+      </div>
+
+      <p id="date">Sunday, November 22, 2026</p>
+
+      <div class="clock-footer">
+        <span class="live-dot"></span>
+        LIVE LOCAL TIME
+      </div>
     </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
