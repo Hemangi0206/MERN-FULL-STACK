@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h2>FocusFlow</h2>
+        <p>Your day,Your Time ,Your Responsibility!!</p>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="subtitle">YOUR PERSONAL STUDY SPACE</p>
+          <h1>Make today <span>count.</span></h1>
+          <p>Plan your study sessions and keep moving forward.</p>
+        </div>
+
+        <div class="date-card">
+          <span id="dayName"></span>
+          <h3 id="todayDate"></h3>
+        </div>
+      </section>
+
+      <section class="progress-card">
+        <div class="progress-heading">
+          <div>
+            <p class="subtitle">DAILY PROGRESS</p>
+            <h3>
+              <span id="completedCount">0</span> of
+              <span id="totalCount">0</span> tasks completed
+            </h3>
+          </div>
+          <h3 id="progressPercent">0%</h3>
+        </div>
+
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+      </section>
+
+      <section class="planner">
+        <div class="section-heading">
+          <div>
+            <p class="subtitle">YOUR PLAN</p>
+            <h2>Today's Tasks</h2>
+          </div>
+          <span id="taskLabel">0 tasks</span>
+        </div>
+
+        <form id="taskForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What do you need to study?"
+            required
+          />
+
+          <select id="subjectInput">
+            <option value="General">General</option>
+            <option value="HTML & CSS">HTML & CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="C++">C++</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <button type="submit">Add Task +</button>
+        </form>
+
+        <div id="taskList"></div>
+
+        <div id="emptyState">
+          <h3>Your plan starts here!</h3>
+          <p>Add your first task and make today productive.</p>
+        </div>
+
+        <button id="clearCompleted" type="button">Clear completed tasks</button>
+      </section>
+
+      <footer>
+        <p>Small steps add up. Keep going.</p>
+        <p>FocusFlow © 2026</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

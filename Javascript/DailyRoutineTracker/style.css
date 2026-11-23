@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f5ef;
+  color: #26352d;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 760px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+header h2 {
+  font-size: 22px;
+}
+
+header p {
+  color: #818b81;
+  font-size: 13px;
+}
+
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.subtitle {
+  color: #82975c;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.welcome h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.welcome h1 span {
+  color: #8ca95d;
+}
+
+.welcome p:last-child {
+  color: #818b81;
+  font-size: 13px;
+}
+
+.date-card {
+  background: white;
+  padding: 15px;
+  border: 1px solid #e5e9dd;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 110px;
+}
+
+.date-card span {
+  display: block;
+  color: #879184;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.progress-card,
+.planner {
+  background: white;
+  padding: 23px;
+  border: 1px solid #e7e9e1;
+  border-radius: 12px;
+}
+
+.progress-card {
+  margin-bottom: 20px;
+}
+
+.progress-heading,
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-heading h3 {
+  font-size: 15px;
+}
+
+#progressPercent {
+  color: #718e45;
+  font-size: 21px;
+}
+
+.progress-track {
+  height: 9px;
+  background: #edf0e8;
+  border-radius: 20px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #a8c66b;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-size: 23px;
+}
+
+#taskLabel {
+  background: #f0f4e8;
+  color: #70884b;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+#taskForm {
+  display: grid;
+  grid-template-columns: 1fr 140px auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskForm input,
+#taskForm select {
+  padding: 12px;
+  border: 1px solid #e2e7dd;
+  border-radius: 7px;
+  outline: none;
+  min-width: 0;
+}
+
+#taskForm input:focus,
+#taskForm select:focus {
+  border-color: #9db66e;
+}
+
+#taskForm button {
+  background: #293b31;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+#taskForm button:hover {
+  background: #405a48;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #edf0e9;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.task-item input {
+  width: 16px;
+  height: 16px;
+  accent-color: #829e53;
+  cursor: pointer;
+}
+
+.task-info {
+  flex: 1;
+}
+
+.task-info strong {
+  display: block;
+  font-size: 13px;
+}
+
+.task-info span {
+  display: block;
+  font-size: 11px;
+  color: #929b91;
+  margin-top: 5px;
+}
+
+.task-item.completed strong {
+  text-decoration: line-through;
+  color: #9aa39a;
+}
+
+.delete-button {
+  border: none;
+  background: none;
+  color: #bd5c50;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#emptyState {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+#emptyState h3 {
+  margin-bottom: 8px;
+}
+
+#emptyState p {
+  color: #929b91;
+  font-size: 12px;
+}
+
+#clearCompleted {
+  display: none;
+  margin: 15px 0 0 auto;
+  border: none;
+  background: none;
+  color: #84916f;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  color: #8d978c;
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  header p {
+    display: none;
+  }
+
+  .welcome {
+    align-items: flex-start;
+  }
+
+  .welcome h1 {
+    font-size: 34px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #taskForm input {
+    grid-column: 1 / -1;
+  }
+
+  #taskForm button {
+    padding: 12px;
+  }
+
+  .progress-card,
+  .planner {
+    padding: 16px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
