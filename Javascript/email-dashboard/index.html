@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>MailBox</h2>
+        <button class="active">📩 Inbox</button>
+        <p>API Email Dashboard</p>
+      </aside>
+
+      <main class="main-content">
+        <header>
+          <div>
+            <h1>Inbox</h1>
+            <p>Manage your messages</p>
+          </div>
+
+          <input type="text" id="searchInput" placeholder="Search emails..." />
+        </header>
+
+        <div class="content">
+          <section class="email-section">
+            <h3>All Messages</h3>
+
+            <p id="status">Loading emails...</p>
+
+            <div id="emailList"></div>
+          </section>
+
+          <section class="details-section">
+            <h3>Email Details</h3>
+
+            <div id="emailDetails">
+              <p>Select an email to view details.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
