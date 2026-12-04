@@ -4,6 +4,7 @@ const status = document.getElementById("status");
 const searchInput = document.getElementById("searchInput");
 
 let emails = [];
+
 async function fetchEmails() {
   try {
     status.innerText = "Loading emails...";
@@ -23,11 +24,19 @@ async function fetchEmails() {
     status.innerText = emails.length + " messages found";
 
     displayEmails(emails);
+
+    emailDetails.innerHTML = `
+      <div class="empty-details">
+        <h2>Welcome to Inbox</h2>
+        <p>Select an email to read its message.</p>
+      </div>
+    `;
   } catch (error) {
-    status.innerText = "Something went wrong!";
+    status.innerText = "Unable to load emails. Please try again.";
     console.error(error);
   }
 }
+
 function displayEmails(emailData) {
   emailList.innerHTML = "";
 
@@ -35,17 +44,24 @@ function displayEmails(emailData) {
     emailList.innerHTML = "<p>No emails found.</p>";
     return;
   }
-}
+
   emailData.forEach(function (email) {
     const card = document.createElement("div");
 
     card.className = "email-card";
 
-    card.innerHTML = `
-            <h4>${email.name}</h4>
-            <p>${email.email}</p>
-            <span>View Message →</span>
-        `;
+    const heading = document.createElement("h4");
+    heading.innerText = email.name;
+
+    const sender = document.createElement("p");
+    sender.innerText = email.email;
+
+    const viewText = document.createElement("span");
+    viewText.innerText = "View Message →";
+
+    card.appendChild(heading);
+    card.appendChild(sender);
+    card.appendChild(viewText);
 
     card.addEventListener("click", function () {
       showEmailDetails(email, card);
@@ -53,6 +69,8 @@ function displayEmails(emailData) {
 
     emailList.appendChild(card);
   });
+}
+
 function showEmailDetails(email, selectedCard) {
   document.querySelectorAll(".email-card").forEach(function (card) {
     card.classList.remove("selected");
@@ -60,23 +78,36 @@ function showEmailDetails(email, selectedCard) {
 
   selectedCard.classList.add("selected");
 
-  emailDetails.innerHTML = `
-        <h2>${email.name}</h2>
+  emailDetails.innerHTML = "";
 
-        <p><strong>From:</strong> ${email.email}</p>
+  const heading = document.createElement("h2");
+  heading.innerText = email.name;
 
-        <p><strong>Message ID:</strong> ${email.id}</p>
+  const sender = document.createElement("p");
+  sender.innerText = "From: " + email.email;
 
-        <p><strong>Related Post ID:</strong> ${email.postId}</p>
+  const messageId = document.createElement("p");
+  messageId.innerText = "Message ID: " + email.id;
 
-        <hr>
+  const postId = document.createElement("p");
+  postId.innerText = "Related Post ID: " + email.postId;
 
-        <p class="message">${email.body}</p>
-    `;
+  const line = document.createElement("hr");
+
+  const message = document.createElement("p");
+  message.className = "message";
+  message.innerText = email.body;
+
+  emailDetails.appendChild(heading);
+  emailDetails.appendChild(sender);
+  emailDetails.appendChild(messageId);
+  emailDetails.appendChild(postId);
+  emailDetails.appendChild(line);
+  emailDetails.appendChild(message);
 }
 
 searchInput.addEventListener("input", function () {
-  const searchText = searchInput.value.toLowerCase();
+  const searchText = searchInput.value.toLowerCase().trim();
 
   const filteredEmails = emails.filter(function (email) {
     return (
@@ -86,6 +117,9 @@ searchInput.addEventListener("input", function () {
     );
   });
 
+  status.innerText = filteredEmails.length + " messages found";
+
   displayEmails(filteredEmails);
 });
+
 fetchEmails();

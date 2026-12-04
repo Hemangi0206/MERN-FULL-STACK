@@ -6,7 +6,7 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f6fb;
+  background-color: #f5f7fc;
   color: #252b42;
 }
 
@@ -15,181 +15,265 @@ body {
   min-height: 100vh;
 }
 
-/* Sidebar */
-
 .sidebar {
-  width: 230px;
+  width: 240px;
+  min-width: 240px;
   background-color: #202b46;
   color: white;
-  padding: 30px 20px;
+  padding: 32px 20px;
 }
 
 .sidebar h2 {
+  font-size: 24px;
   margin-bottom: 40px;
+  letter-spacing: 0.5px;
 }
 
 .sidebar button {
   width: 100%;
-  padding: 13px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   text-align: left;
   background-color: transparent;
-  color: white;
+  color: #d5dced;
   font-size: 15px;
   cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sidebar button:hover {
+  background-color: #344363;
+  color: white;
+  padding-left: 21px;
 }
 
 .sidebar button.active {
-  background-color: #40557f;
+  background-color: #526da5;
+  color: white;
+  font-weight: bold;
 }
 
 .sidebar p {
-  margin-top: 30px;
+  margin-top: 35px;
   font-size: 12px;
-  color: #b9c3d8;
+  color: #aebbd3;
+  line-height: 1.6;
 }
-
-/* Main Content */
-
 .main-content {
   flex: 1;
-  padding: 30px;
+  min-width: 0;
+  padding: 35px;
 }
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  gap: 25px;
   margin-bottom: 30px;
 }
 
 header h1 {
-  font-size: 28px;
+  font-size: 30px;
+  color: #202b46;
+  margin-bottom: 8px;
 }
 
 header p {
-  color: #777;
-  margin-top: 6px;
+  color: #8991a5;
+  font-size: 14px;
 }
 
 header input {
-  width: 250px;
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  width: 280px;
+  padding: 14px 18px;
+  border: 1px solid #e1e5ef;
+  border-radius: 10px;
   outline: none;
+  background-color: white;
+  font-size: 14px;
+  transition: 0.3s ease;
 }
 
 header input:focus {
   border-color: #526da5;
+  box-shadow: 0 0 0 3px rgba(82, 109, 165, 0.12);
 }
 
-/* Content Layout */
-
+header input::placeholder {
+  color: #a0a7b7;
+}
 .content {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: start;
 }
 
 .email-section,
 .details-section {
   background-color: white;
-  padding: 22px;
-  border-radius: 12px;
-  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #edf0f6;
+  box-shadow: 0 5px 20px rgba(32, 43, 70, 0.04);
+  min-width: 0;
 }
 
 h3 {
+  font-size: 18px;
+  color: #202b46;
   margin-bottom: 20px;
 }
-
-/* Email Cards */
-
+#status {
+  color: #8991a5;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
 .email-card {
-  padding: 16px;
-  border-bottom: 1px solid #eee;
+  padding: 18px 15px;
+  border-bottom: 1px solid #edf0f5;
+  border-radius: 9px;
   cursor: pointer;
-  transition: 0.2s;
+  transition: 0.25s ease;
+}
+
+.email-card:last-child {
+  border-bottom: none;
 }
 
 .email-card:hover {
-  background-color: #f2f5fb;
+  background-color: #f6f8fd;
+  transform: translateX(3px);
 }
 
 .email-card.selected {
-  background-color: #eaf0fc;
+  background-color: #edf2fc;
   border-left: 4px solid #526da5;
+  padding-left: 17px;
 }
 
 .email-card h4 {
-  font-size: 15px;
-  margin-bottom: 7px;
+  font-size: 14px;
+  color: #252b42;
+  margin-bottom: 8px;
+  line-height: 1.5;
 }
 
 .email-card p {
-  color: #777;
+  color: #8991a5;
   font-size: 13px;
-  margin-bottom: 5px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
 }
 
 .email-card span {
   color: #526da5;
   font-size: 12px;
+  font-weight: bold;
 }
-
-#status {
-  color: #777;
-  margin-bottom: 12px;
-}
-
-/* Email Details */
-
 #emailDetails {
-  line-height: 1.7;
+  line-height: 1.8;
   overflow-wrap: anywhere;
+  color: #454d63;
 }
 
 #emailDetails h2 {
-  font-size: 20px;
-  margin-bottom: 15px;
+  font-size: 23px;
+  color: #202b46;
+  margin-bottom: 20px;
+  line-height: 1.4;
 }
 
 #emailDetails p {
+  font-size: 14px;
   margin-bottom: 12px;
 }
 
-#emailDetails .message {
-  margin-top: 25px;
-  color: #555;
+#emailDetails hr {
+  border: none;
+  border-top: 1px solid #edf0f5;
+  margin: 22px 0;
 }
 
-/* Responsive Design */
+#emailDetails .message {
+  margin-top: 20px;
+  color: #596176;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.empty-details {
+  text-align: center;
+  padding: 70px 15px;
+}
 
-@media (max-width: 800px) {
+.empty-details h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+  color: #202b46;
+}
+
+.empty-details p {
+  color: #8991a5;
+}
+.email-section {
+  max-height: 750px;
+  overflow-y: auto;
+}
+
+.email-section::-webkit-scrollbar {
+  width: 6px;
+}
+
+.email-section::-webkit-scrollbar-thumb {
+  background-color: #dce2ef;
+  border-radius: 10px;
+}
+
+.email-section::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+@media (max-width: 950px) {
   .sidebar {
-    width: 170px;
+    width: 200px;
+    min-width: 200px;
+  }
+
+  .main-content {
+    padding: 25px;
   }
 
   .content {
     grid-template-columns: 1fr;
   }
+
+  .email-section {
+    max-height: 450px;
+  }
 }
 
-@media (max-width: 550px) {
+@media (max-width: 600px) {
   .container {
     flex-direction: column;
   }
 
   .sidebar {
     width: 100%;
-    padding: 18px;
+    min-width: 0;
+    padding: 20px;
   }
 
   .sidebar h2 {
-    margin-bottom: 15px;
+    margin-bottom: 18px;
+    font-size: 21px;
+  }
+
+  .sidebar button {
+    width: auto;
+    margin-right: 5px;
+    padding: 10px 13px;
   }
 
   .sidebar p {
@@ -201,11 +285,25 @@ h3 {
   }
 
   header {
-    align-items: flex-start;
+    align-items: stretch;
     flex-direction: column;
+    gap: 18px;
+  }
+
+  header h1 {
+    font-size: 25px;
   }
 
   header input {
     width: 100%;
+  }
+
+  .content {
+    gap: 18px;
+  }
+
+  .email-section,
+  .details-section {
+    padding: 18px;
   }
 }
