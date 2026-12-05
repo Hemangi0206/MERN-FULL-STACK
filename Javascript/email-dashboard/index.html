@@ -5,39 +5,177 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Email Dashboard</title>
     <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
+
   <body>
     <div class="container">
       <aside class="sidebar">
-        <h2>MailBox</h2>
-        <button class="active">📩 Inbox</button>
-        <p>API Email Dashboard</p>
+        <div class="logo">
+          <i class="fa-solid fa-envelope"></i>
+          <h2>MailBox</h2>
+        </div>
+
+        <button class="compose-btn" type="button">
+          <i class="fa-solid fa-pen"></i>
+          Compose
+        </button>
+
+        <p class="menu-title">MENU</p>
+
+        <div class="sidebar-menu">
+          <button class="menu-item active" type="button">
+            <i class="fa-solid fa-inbox"></i>
+            Inbox
+          </button>
+
+          <button class="menu-item" type="button">
+            <i class="fa-regular fa-star"></i>
+            Starred
+          </button>
+
+          <button class="menu-item" type="button">
+            <i class="fa-regular fa-paper-plane"></i>
+            Sent
+          </button>
+
+          <button class="menu-item" type="button">
+            <i class="fa-regular fa-file"></i>
+            Drafts
+          </button>
+
+          <button class="menu-item" type="button">
+            <i class="fa-solid fa-box-archive"></i>
+            Archive
+          </button>
+
+          <button class="menu-item" type="button">
+            <i class="fa-regular fa-trash-can"></i>
+            Trash
+          </button>
+        </div>
+
+        <div class="profile">
+          <div class="profile-avatar">H</div>
+          <div>
+            <h4>My Account</h4>
+            <p>Email Dashboard</p>
+          </div>
+        </div>
       </aside>
 
       <main class="main-content">
-        <header>
+        <header class="top-header">
           <div>
             <h1>Inbox</h1>
-            <p>Manage your messages</p>
+            <p>Manage and organize your emails</p>
           </div>
 
-          <input type="text" id="searchInput" placeholder="Search emails..." />
+          <div class="header-actions">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search emails..."
+              />
+            </div>
+
+            <button class="notification-btn" type="button">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+
+            <div class="header-avatar">H</div>
+          </div>
         </header>
 
-        <div class="content">
-          <section class="email-section">
-            <h3>All Messages</h3>
+        <div class="dashboard-content">
+          <section class="stats-section">
+            <div class="stat-card">
+              <div class="stat-icon blue">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <p>Total Messages</p>
+                <h2 id="totalEmails">0</h2>
+              </div>
+            </div>
 
-            <p id="status">Loading emails...</p>
+            <div class="stat-card">
+              <div class="stat-icon purple">
+                <i class="fa-regular fa-envelope-open"></i>
+              </div>
+              <div>
+                <p>Email Service</p>
+                <h2>Active</h2>
+              </div>
+            </div>
 
-            <div id="emailList"></div>
+            <div class="stat-card">
+              <div class="stat-icon orange">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <div>
+                <p>Dashboard</p>
+                <h2>Overview</h2>
+              </div>
+            </div>
           </section>
 
-          <section class="details-section">
-            <h3>Email Details</h3>
+          <section class="content">
+            <div class="email-section">
+              <div class="section-header">
+                <div>
+                  <h3>All Messages</h3>
+                  <p>Your recent emails</p>
+                </div>
 
-            <div id="emailDetails">
-              <p>Select an email to view details.</p>
+                <button
+                  class="refresh-btn"
+                  onclick="loadEmails()"
+                  type="button"
+                >
+                  <i class="fa-solid fa-rotate-right"></i>
+                  Refresh
+                </button>
+              </div>
+
+              <div class="email-toolbar">
+                <span>EMAIL INBOX</span>
+                <span id="emailCount">0 Messages</span>
+              </div>
+
+              <p id="status">Loading emails...</p>
+
+              <div id="emailList"></div>
+            </div>
+
+            <div class="details-section">
+              <div class="details-header">
+                <div>
+                  <h3>Email Details</h3>
+                  <p>Message preview</p>
+                </div>
+
+                <i class="fa-regular fa-envelope-open"></i>
+              </div>
+
+              <div id="emailDetails">
+                <div class="empty-state">
+                  <div class="empty-icon">
+                    <i class="fa-regular fa-envelope"></i>
+                  </div>
+
+                  <h4>No Email Selected</h4>
+
+                  <p>
+                    Select an email from your inbox to read its contents here.
+                  </p>
+                </div>
+              </div>
             </div>
           </section>
         </div>
