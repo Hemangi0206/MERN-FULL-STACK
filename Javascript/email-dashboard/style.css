@@ -8,7 +8,7 @@
 
 body {
   font-family: "DM Sans", sans-serif;
-  background: #f5f6fb;
+  background: #f6f7fc;
   color: #252942;
 }
 
@@ -28,10 +28,10 @@ button {
 }
 
 .sidebar {
-  width: 255px;
-  background: #171b35;
+  width: 250px;
+  background: #191d38;
   color: white;
-  padding: 30px 20px 20px;
+  padding: 27px 18px 20px;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -41,49 +41,50 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin: 0 0 35px 7px;
+  margin: 0 0 34px 8px;
 }
 
 .logo-icon {
-  width: 39px;
-  height: 39px;
-  background: #7668ed;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #8879ff, #6556db);
   border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 18px;
+  box-shadow: 0 5px 16px #7565ee40;
 }
 
 .logo h2 {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 22px;
+  font-size: 21px;
   letter-spacing: -1px;
 }
 
 .logo h2 span {
-  color: #9287ff;
+  color: #a99dff;
 }
 
 .compose-btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 11px;
   width: 100%;
-  padding: 15px;
-  background: #7869ed;
+  padding: 14px;
+  background: #8172f3;
   color: white;
   border: none;
-  border-radius: 11px;
-  font-size: 14px;
+  border-radius: 10px;
+  font-size: 13px;
   font-weight: 700;
-  box-shadow: 0 8px 20px #7869ed35;
-  transition: 0.3s;
+  box-shadow: 0 7px 18px #8172f340;
+  transition: 0.25s;
 }
 
 .compose-btn:hover {
-  background: #8c7fff;
+  background: #968aff;
   transform: translateY(-2px);
 }
 
@@ -91,28 +92,28 @@ button {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  color: #8589a7;
-  margin: 37px 0 14px 10px;
+  color: #858ba9;
+  margin: 35px 0 14px 11px;
 }
 
 .sidebar-menu {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
 }
 
 .menu-item {
   display: flex;
   align-items: center;
   gap: 13px;
-  padding: 13px 12px;
-  color: #a7abc2;
+  padding: 12px;
+  color: #a9aec8;
   background: transparent;
   border: none;
   border-radius: 9px;
   text-align: left;
   font-size: 13px;
-  transition: 0.25s;
+  transition: 0.2s;
 }
 
 .menu-item i {
@@ -125,19 +126,20 @@ button {
 }
 
 .menu-item:hover {
-  background: #ffffff10;
+  background: #ffffff0c;
   color: white;
 }
 
 .menu-item.active {
-  background: #7668ed25;
-  color: #a99fff;
+  background: #8172f326;
+  color: #b6adff;
   font-weight: 700;
+  box-shadow: inset 3px 0 #9284ff;
 }
 
 .menu-count {
   font-size: 11px;
-  color: #a99fff;
+  color: #b6adff;
 }
 
 .sidebar-bottom {
@@ -145,11 +147,11 @@ button {
 }
 
 .storage-card {
-  background: #ffffff0c;
+  background: #ffffff09;
   border: 1px solid #ffffff12;
-  border-radius: 11px;
+  border-radius: 12px;
   padding: 15px;
-  margin-bottom: 22px;
+  margin-bottom: 21px;
 }
 
 .storage-heading {
@@ -161,7 +163,7 @@ button {
 }
 
 .storage-heading i {
-  color: #a99fff;
+  color: #a99dff;
 }
 
 .storage-bar {
@@ -169,23 +171,24 @@ button {
   background: #ffffff20;
   border-radius: 10px;
   margin: 13px 0 9px;
+  overflow: hidden;
 }
 
 .storage-bar div {
   height: 100%;
   width: 35%;
-  background: #9285ff;
+  background: #9688ff;
   border-radius: 10px;
 }
 
 .storage-card p {
   font-size: 10px;
-  color: #999db5;
+  color: #a1a6c0;
 }
 
 .profile {
   border-top: 1px solid #ffffff15;
-  padding-top: 19px;
+  padding-top: 18px;
   display: flex;
   align-items: center;
   gap: 11px;
@@ -214,12 +217,12 @@ button {
 
 .profile p {
   font-size: 10px;
-  color: #999db5;
+  color: #a1a6c0;
   margin-top: 4px;
 }
 
 .profile > i {
-  color: #999db5;
+  color: #a1a6c0;
   font-size: 14px;
 }
 
@@ -230,34 +233,35 @@ button {
 
 .top-header {
   background: white;
-  padding: 23px 38px;
+  padding: 23px 36px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  border-bottom: 1px solid #eceef4;
+  border-bottom: 1px solid #eceef5;
 }
 
 .breadcrumb {
   font-size: 9px;
-  color: #a2a6b7;
+  color: #a0a5b8;
   letter-spacing: 1.3px;
   font-weight: 700;
   margin-bottom: 8px;
 }
 
 .breadcrumb span {
-  color: #7768e9;
+  color: #7869e9;
 }
 
 .page-heading h1 {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 25px;
   letter-spacing: -0.8px;
+  color: #252942;
 }
 
 .page-heading p {
-  color: #999daf;
+  color: #9298ad;
   font-size: 12px;
   margin-top: 5px;
 }
@@ -265,23 +269,30 @@ button {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 13px;
 }
 
 .search-box {
-  width: 275px;
+  width: 270px;
   height: 43px;
-  background: #f6f7fb;
-  border: 1px solid #eceef4;
-  border-radius: 9px;
+  background: #f8f8fc;
+  border: 1px solid #eceef5;
+  border-radius: 10px;
   display: flex;
   align-items: center;
-  padding: 0 12px;
+  padding: 0 13px;
   gap: 10px;
+  transition: 0.2s;
+}
+
+.search-box:focus-within {
+  border-color: #9b8ff2;
+  box-shadow: 0 0 0 3px #8172f315;
+  background: white;
 }
 
 .search-box i {
-  color: #999daf;
+  color: #9298ad;
   font-size: 13px;
 }
 
@@ -304,10 +315,16 @@ button {
   position: relative;
   width: 42px;
   height: 42px;
-  border: 1px solid #eceef4;
-  border-radius: 9px;
+  border: 1px solid #eceef5;
+  border-radius: 10px;
   background: white;
   color: #737991;
+  transition: 0.2s;
+}
+
+.notification-btn:hover {
+  background: #f5f3ff;
+  color: #7869e9;
 }
 
 .notification-btn span {
@@ -321,31 +338,43 @@ button {
 }
 
 .header-avatar {
-  background: #7668ed;
+  background: #7869ed;
   color: white;
 }
 
 .dashboard-content {
-  padding: 29px 38px;
+  padding: 29px 36px;
   max-width: 1800px;
   margin: auto;
 }
 
 .welcome-banner {
-  background: linear-gradient(110deg, #24294c, #454075);
-  border-radius: 15px;
-  padding: 27px 30px;
+  background: linear-gradient(115deg, #252a50, #504782);
+  border-radius: 16px;
+  padding: 30px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   color: white;
   overflow: hidden;
   position: relative;
-  margin-bottom: 23px;
+  margin-bottom: 24px;
+  box-shadow: 0 9px 25px #292d501c;
+}
+
+.welcome-banner::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid #ffffff13;
+  border-radius: 50%;
+  right: 65px;
+  top: -125px;
 }
 
 .welcome-label {
-  color: #c0b8ff;
+  color: #c5bcff;
   font-size: 9px;
   letter-spacing: 1.6px;
   font-weight: 700;
@@ -353,8 +382,8 @@ button {
 
 .welcome-banner h2 {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 22px;
-  margin: 9px 0;
+  font-size: 23px;
+  margin: 10px 0;
 }
 
 .welcome-banner h2 span {
@@ -362,46 +391,48 @@ button {
 }
 
 .welcome-banner p {
-  color: #c0c3d8;
+  color: #d0d0e3;
   font-size: 12px;
 }
 
 .welcome-art {
-  width: 100px;
-  height: 100px;
-  border-radius: 30px;
-  background: #ffffff12;
-  border: 1px solid #ffffff20;
+  width: 95px;
+  height: 95px;
+  border-radius: 25px;
+  background: #ffffff13;
+  border: 1px solid #ffffff25;
   display: flex;
   align-items: center;
   justify-content: center;
-  transform: rotate(-10deg);
   margin-right: 35px;
+  transform: rotate(-7deg);
+  z-index: 1;
 }
 
 .welcome-art i {
-  font-size: 42px;
-  color: #c4bbff;
+  font-size: 40px;
+  color: #d2caff;
 }
 
 .stats-section {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 17px;
-  margin-bottom: 23px;
+  margin-bottom: 24px;
 }
 
 .stat-card {
   background: white;
-  padding: 19px;
-  border: 1px solid #eceef4;
-  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #eceef5;
+  border-radius: 13px;
   transition: 0.25s;
 }
 
 .stat-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 24px #2529420b;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px #2529420c;
+  border-color: #e0dcff;
 }
 
 .stat-top {
@@ -411,9 +442,9 @@ button {
 }
 
 .stat-icon {
-  width: 39px;
-  height: 39px;
-  border-radius: 10px;
+  width: 41px;
+  height: 41px;
+  border-radius: 11px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -443,14 +474,15 @@ button {
 .stat-label {
   font-size: 9px;
   font-weight: 700;
-  color: #a3a7b7;
+  color: #9da3b7;
   letter-spacing: 0.7px;
 }
 
 .stat-card h2 {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 25px;
-  margin: 14px 0 5px;
+  font-size: 27px;
+  margin: 15px 0 5px;
+  color: #292d49;
 }
 
 .stat-card .connection-status {
@@ -460,24 +492,25 @@ button {
 
 .stat-card p {
   font-size: 10px;
-  color: #a0a4b4;
+  color: #9da3b7;
 }
 
 .content {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr);
-  gap: 19px;
+  gap: 20px;
   align-items: stretch;
 }
 
 .email-section,
 .details-section {
   background: white;
-  border: 1px solid #eceef4;
-  border-radius: 13px;
-  padding: 22px;
+  border: 1px solid #eceef5;
+  border-radius: 14px;
+  padding: 23px;
   min-width: 0;
   min-height: 490px;
+  box-shadow: 0 3px 14px #25294205;
 }
 
 .section-header,
@@ -492,12 +525,13 @@ button {
 .details-header h3 {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 15px;
+  color: #292d49;
 }
 
 .section-header p,
 .details-header p {
   font-size: 11px;
-  color: #a1a5b4;
+  color: #9da3b7;
   margin-top: 5px;
 }
 
@@ -509,10 +543,12 @@ button {
   border-radius: 8px;
   font-size: 11px;
   font-weight: 700;
+  transition: 0.2s;
 }
 
 .refresh-btn:hover {
-  background: #e7e3ff;
+  background: #e5e1ff;
+  transform: translateY(-1px);
 }
 
 .refresh-btn i {
@@ -524,21 +560,22 @@ button {
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid #eff0f5;
-  margin-top: 20px;
+  margin-top: 21px;
   padding-bottom: 12px;
 }
 
 .filter-tabs {
   display: flex;
-  gap: 17px;
+  gap: 19px;
 }
 
 .filter-tab {
   background: transparent;
   border: none;
-  color: #a0a4b4;
+  color: #9da3b7;
   font-size: 11px;
   padding: 5px 0;
+  transition: 0.2s;
 }
 
 .filter-tab.active {
@@ -549,11 +586,11 @@ button {
 
 #emailCount {
   font-size: 10px;
-  color: #a0a4b4;
+  color: #9da3b7;
 }
 
 #status {
-  color: #999daf;
+  color: #9298ad;
   font-size: 12px;
   padding: 15px 0;
 }
@@ -565,12 +602,13 @@ button {
 
 .email-item {
   display: flex;
-  gap: 11px;
-  padding: 15px 9px;
+  gap: 12px;
+  padding: 16px 10px;
   border-bottom: 1px solid #f0f1f6;
   cursor: pointer;
   transition: 0.2s;
-  border-radius: 8px;
+  border-radius: 9px;
+  position: relative;
 }
 
 .email-item:hover {
@@ -581,16 +619,21 @@ button {
   background: #f1efff;
 }
 
-.email-item.unread .email-info h4,
-.email-item.unread .email-info h5 {
-  color: #272c46;
-  font-weight: 800;
+.email-item.unread::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 28px;
+  width: 5px;
+  height: 5px;
+  background: #7869ed;
+  border-radius: 50%;
 }
 
 .email-avatar {
-  width: 38px;
-  min-width: 38px;
-  height: 38px;
+  width: 39px;
+  min-width: 39px;
+  height: 39px;
   border-radius: 50%;
   background: #eeeaff;
   color: #7869df;
@@ -610,7 +653,7 @@ button {
   font-size: 11px;
   font-weight: 600;
   color: #626981;
-  margin-bottom: 5px;
+  margin-bottom: 6px;
 }
 
 .email-info h5 {
@@ -619,6 +662,12 @@ button {
   font-weight: 600;
   margin-bottom: 5px;
   overflow-wrap: anywhere;
+}
+
+.email-item.unread .email-info h4,
+.email-item.unread .email-info h5 {
+  color: #272c46;
+  font-weight: 800;
 }
 
 .email-info p {
@@ -663,6 +712,7 @@ button {
   border: none;
   color: #a0a4b4;
   font-size: 11px;
+  transition: 0.2s;
 }
 
 .email-actions button:hover {
@@ -676,6 +726,12 @@ button {
   padding: 45px 10px;
 }
 
+.no-emails i {
+  font-size: 27px;
+  margin-bottom: 12px;
+  color: #a79af5;
+}
+
 .details-header {
   padding-bottom: 17px;
   border-bottom: 1px solid #eff0f5;
@@ -683,7 +739,7 @@ button {
 
 .details-header > i {
   color: #7869e9;
-  font-size: 17px;
+  font-size: 18px;
 }
 
 .empty-state {
@@ -697,16 +753,16 @@ button {
 }
 
 .empty-icon {
-  width: 67px;
-  height: 67px;
+  width: 70px;
+  height: 70px;
   background: #f1efff;
   color: #8c7ce9;
-  border-radius: 20px;
+  border-radius: 21px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 25px;
-  margin-bottom: 17px;
+  font-size: 26px;
+  margin-bottom: 18px;
 }
 
 .empty-state h4 {
@@ -738,9 +794,10 @@ button {
 
 .email-detail-content > h2 {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.5;
   overflow-wrap: anywhere;
+  color: #292d49;
 }
 
 .sender-details {
@@ -787,11 +844,13 @@ button {
   padding: 9px 11px;
   border-radius: 7px;
   font-size: 10px;
+  transition: 0.2s;
 }
 
 .detail-actions button:hover {
   color: #7869e9;
   border-color: #7869e9;
+  background: #f8f7ff;
 }
 
 .footer {
@@ -799,7 +858,7 @@ button {
   justify-content: space-between;
   color: #a4a8b7;
   font-size: 10px;
-  padding: 25px 0 5px;
+  padding: 26px 0 5px;
 }
 
 .footer i {
@@ -810,6 +869,7 @@ button {
   position: fixed;
   inset: 0;
   background: #171b3580;
+  backdrop-filter: blur(4px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -825,9 +885,21 @@ button {
   background: white;
   width: 100%;
   max-width: 480px;
-  border-radius: 14px;
-  padding: 23px;
+  border-radius: 15px;
+  padding: 24px;
   box-shadow: 0 20px 70px #171b3530;
+  animation: modalOpen 0.25s ease;
+}
+
+@keyframes modalOpen {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .modal-header {
@@ -866,6 +938,11 @@ button {
   color: #333951;
 }
 
+#composeForm input:focus,
+#composeForm textarea:focus {
+  border-bottom-color: #8879ed;
+}
+
 #composeForm textarea {
   height: 170px;
   resize: vertical;
@@ -892,6 +969,17 @@ button {
   padding: 11px 16px;
   font-size: 11px;
   font-weight: 700;
+  transition: 0.2s;
+}
+
+.modal-footer button:hover {
+  background: #6555db;
+  transform: translateY(-1px);
+}
+
+button:focus-visible {
+  outline: 3px solid #a99dff;
+  outline-offset: 3px;
 }
 
 @media (max-width: 1150px) {
