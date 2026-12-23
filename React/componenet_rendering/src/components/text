@@ -1,0 +1,59 @@
+
+import React from "react";
+import "./ProfileCard.css";
+
+const ProfileCard = () => {
+  return (
+    <div className="profile-card">
+
+      <div className="profile-image-wrapper">
+        <img
+          src="/profile.jpg"
+          alt="Tausif"
+          className="profile-image"
+        />
+
+        <button className="bookmark-btn" aria-label="Bookmark profile">
+          ♡
+        </button>
+      </div>
+
+      <div className="profile-info">
+        <h3>
+          Tausif <span className="verified">✓</span>
+        </h3>
+
+        <p className="profile-description">
+          Product Designer (UX/UI) focusing on
+          interaction and data visualization.
+        </p>
+
+        <div className="profile-stats">
+
+          <div className="stat">
+            <strong className="rating">★ 4.9</strong>
+            <span>Rating</span>
+          </div>
+
+          <div className="stat">
+            <strong>$110k+</strong>
+            <span>Earned</span>
+          </div>
+
+          <div className="stat">
+            <strong>$130/hr</strong>
+            <span>Rate</span>
+          </div>
+
+        </div>
+
+        <button className="contact-btn">
+          ✉ &nbsp; Get In Touch
+        </button>
+
+      </div>
+    </div>
+  );
+};
+
+export default ProfileCard;
