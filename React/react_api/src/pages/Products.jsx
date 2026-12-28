@@ -5,10 +5,12 @@ import { VscErrorCompact } from "react-icons/vsc";
 import { TfiFaceSad } from "react-icons/tfi";
 import { FiEdit } from "react-icons/fi";
 import { IoTrash } from "react-icons/io5";
+import { useNavigate } from "react-router-dom";
 import ProductEditModal from "../components/Products/ProductEditModal";
 
 
 const Products = () => {
+  const navigate = useNavigate();
   const [products, setProducts] = useState([]);
 
   const [loading, setLoading] = useState(false);
@@ -52,24 +54,32 @@ const Products = () => {
       ) : products.length >= 0 ? (
         <div className="w-full grid grid-cols-4 gap-5 p-5">
           {products.map((item, idx) => (
-            <div key={idx} className="border rounded shadow p-3">
+            <div
+              key={item.id ?? idx}
+              onClick={() => navigate(`/productDetails/${item.id}`)}
+              className="border rounded shadow p-3 cursor-pointer hover:shadow-lg transition-shadow"
+            >
               <div className="h-50 relative">
                 <img
                   src={item.image}
-                  alt=""
+                  alt={item.title}
                   className="w-full h-full object-contain"
                 />
                 <div className="flex gap-3 absolute top-0 right-0">
                   <div
                     className="border p-1.5 rounded-full hover:bg-green-300"
-                    onClick={() => {
+                    onClick={(event) => {
+                      event.stopPropagation();
                       setIsProductEditModalOpen(true);
                       setSelectedProduct(item);
                     }}
                   >
                     <FiEdit />
                   </div>
-                  <div className="border p-1.5 rounded-full hover:bg-red-300">
+                  <div
+                    className="border p-1.5 rounded-full hover:bg-red-300"
+                    onClick={(event) => event.stopPropagation()}
+                  >
                     <IoTrash />
                   </div>
                 </div>
