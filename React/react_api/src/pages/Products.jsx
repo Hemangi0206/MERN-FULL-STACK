@@ -5,7 +5,8 @@ import { VscErrorCompact } from "react-icons/vsc";
 import { TfiFaceSad } from "react-icons/tfi";
 import { FiEdit } from "react-icons/fi";
 import { IoTrash } from "react-icons/io5";
-import ProductEditModal from "../components/products/ProductEditModal";
+import ProductEditModal from "../components/Products/ProductEditModal";
+
 
 const Products = () => {
   const [products, setProducts] = useState([]);
