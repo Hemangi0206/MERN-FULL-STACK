@@ -69,8 +69,8 @@ const ProductDetails = () => {
 
             <div className="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden">
               <div className="grid md:grid-cols-2">
-                <div className="bg-gradient-to-br from-gray-50 to-gray-100 p-8 md:p-12 flex items-center justify-center min-h-[400px]">
-                  <div className="w-full h-[350px] flex items-center justify-center">
+                <div className=" from-gray-50 to-gray-100 p-8 md:p-12 flex items-center justify-center">
+                  <div className="w-full flex items-center justify-center">
                     <img
                       src={product.image}
                       alt={product.title}
